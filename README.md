@@ -1,1 +1,0 @@
-# soseiquenada-sei
